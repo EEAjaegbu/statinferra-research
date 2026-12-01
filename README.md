@@ -4,7 +4,11 @@
 
 Live application: https://statinferra.vercel.app/
 
-Companion manuscript: *A Computational Framework for Exploring Probability Distributions and Statistical Inference: An Interactive R Shiny Laboratory*. Author-reviewed working paper; not peer reviewed. No DOI or public repository has yet been assigned. This archive is prepared for author approval, not already published.
+Companion manuscript: *A Computational Framework for Exploring Probability Distributions and Statistical Inference: An Interactive R Shiny Laboratory*.
+
+This repository contains StatInferra Version 3.1.1, its companion research manuscript, computational validation results, datasets and reproducibility materials. The manuscript is an author-reviewed working paper and has not undergone formal peer review.
+
+The software is publicly available through GitHub and is prepared for permanent archival preservation through Zenodo.
 
 ## Quick start
 
