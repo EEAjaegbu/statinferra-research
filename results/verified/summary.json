@@ -1,0 +1,15 @@
+{
+  "validation_passes": 154,
+  "export_values": 5421,
+  "binomial_mass_full": 1.0,
+  "binomial_mean": 2.4000000000000004,
+  "binomial_variance": 2.1119999999999997,
+  "binomial_export_mass": 0.998583176363075,
+  "normal_window_mass": 0.99,
+  "normal_trapezoidal_integral": 0.990000212118043,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8"
+}

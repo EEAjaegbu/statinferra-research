@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use StatInferra, please cite this software release and its companion manuscript."
+title: "StatInferra: Probability Distribution & Statistical Inference Laboratory"
+type: software
+version: 3.1.1
+authors:
+  - family-names: Ajaegbu
+    given-names: Ebuka Emmanuel
+    orcid: "https://orcid.org/0009-0000-8244-5633"
+    affiliation: "Independent Researcher, Lagos, Nigeria"
+url: "https://statinferra.vercel.app/"

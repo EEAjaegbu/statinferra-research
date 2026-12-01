@@ -1,0 +1,14 @@
+case,event,reference_probability,interface_percent
+Binomial,P(0 <= X <= 4),0.9172806237712642,91.7281
+Binomial,P(1 <= X <= 4),0.8397178301330747,83.9718
+Binomial,P(X >= 5),0.08271937622873575,8.2719
+Binomial,P(X = 2),0.27403383702748796,27.4034
+Binomial,P(X > 5),0.026018460588337407,2.6018
+Standard normal,P(-1 <= Z <= 1),0.6826894921370859,68.2689
+Standard normal,P(-2 <= Z <= 2),0.9544997361036416,95.45
+Standard normal,P(-3 <= Z <= 3),0.9973002039367398,99.73
+Standard normal,P(Z <= 1),0.8413447460685429,84.1345
+Standard normal,P(Z > 2),0.022750131948179195,2.275
+Standard normal,P(Z = 0),0.0,0.0
+Standard normal,P(-2.5 <= Z <= 2.5),0.9875806693484477,98.7581
+Standard normal,Initial upper-tail,0.8413446999999998,84.1345

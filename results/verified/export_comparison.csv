@@ -1,0 +1,7 @@
+case,function,values,max_abs_error
+Binomial,density,8,4.996003610813204e-16
+Binomial,cumulative,8,5.551115123125783e-16
+Binomial,upper_tail,8,6.661338147750939e-16
+Standard normal,density,1799,1.5265566588595902e-15
+Standard normal,cumulative,1799,1.5543122344752192e-15
+Standard normal,upper_tail,1799,1.5543122344752192e-15

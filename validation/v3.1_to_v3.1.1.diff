@@ -1,0 +1,53 @@
+--- v3.1/app.R
++++ v3.1.1/app.R
+@@ -1,5 +1,23 @@
+ library(shiny)
+ library(ggplot2)
++
++# ============================================================
++# SHINYLIVE DOWNLOAD COMPATIBILITY (Chromium issue 468227)
++# https://shiny.posit.co/r/components/inputs/download-button/
++# Preserve Shiny's download binding; remove the HTML download
++# attribute so the Shinylive service worker can serve the file.
++# ============================================================
++downloadButton <- function(...) {
++  tag <- shiny::downloadButton(...)
++  tag$attribs$download <- NULL
++  tag
++}
++
++downloadLink <- function(...) {
++  tag <- shiny::downloadLink(...)
++  tag$attribs$download <- NULL
++  tag
++}
+ 
+ # ============================================================
+ # PROBABILITY DISTRIBUTION & STATISTICAL INFERENCE LABORATORY
+@@ -7,7 +25,7 @@
+ # Author: Ebuka Emmanuel Ajaegbu, CIA, ACS
+ # Discipline: Applied Statistics and Statistical Inference
+ # Research Laboratory: 02
+-# Version: 3.1
++# Version: 3.1.1
+ # Year: 2026
+ #
+ # A unified academic application for discrete and continuous probability
+@@ -2596,7 +2614,7 @@
+                         
+                         "Probability Distribution & Statistical Inference Laboratory",
+                         
+-                        "(Version 3.1) [Computer software]."
++                        "(Version 3.1.1) [Computer software]."
+                         
+                       )
+                       
+@@ -2684,7 +2702,7 @@
+     
+     br(),
+     
+-    "Research Laboratory 02 | Version 3.1 | R and Shiny"
++    "Research Laboratory 02 | Version 3.1.1 | R and Shiny"
+     
+   )
+   
